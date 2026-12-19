@@ -1,5 +1,5 @@
 'use strict';
-/* Granca Maniac – et match-3-spill. Alt i én fil, ingen avhengigheter. */
+/* Summer Candy Maniac – et match-3-spill. Alt i én fil, ingen avhengigheter. */
 (() => {
 const W = 8, H = 8;
 const COLORS = [
@@ -78,7 +78,7 @@ const ENDING = [
   [B, 'Sannheten er... jeg var bare sur fordi ingen noen gang har gitt meg godteri.'],
   [G, 'Å, Isbaronen! Hvorfor sa du ikke det? Her, smak en kjærlighet. 🍭'],
   [B, 'Mmm... den er jo NYDELIG! Kan jeg bli din aller første faste kunde?'],
-  [G, 'Selvsagt! Og du – takk for at du reddet fabrikken min. Du er en ekte Granca-maniac! 😘'],
+  [G, 'Selvsagt! Og du – takk for at du reddet fabrikken min. Du er en ekte Summer Candy Maniac! 😘'],
 ];
 const chapterOf = (i) => { let ch = 0; CHAPTERS.forEach((c, k) => { if (i >= c.from) ch = k; }); return ch; };
 const PORTRAIT = { granca: ['logo.svg', 'Granca'], baron: ['baron.svg', 'Isbaronen'] };

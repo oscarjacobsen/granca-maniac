@@ -33,7 +33,7 @@ button { font-family: inherit; cursor: pointer; }
   -webkit-text-stroke: 2px #7a1240;
   filter: drop-shadow(0 4px 0 #5a0d30) drop-shadow(0 8px 10px rgba(0,0,0,.35));
 }
-.title span + span {
+.title span:last-child {
   font-size: min(11vw, 6.5vh, 56px);
   background: linear-gradient(#ffe0f0, #ff5fb4 55%, #d1006a);
   -webkit-background-clip: text; background-clip: text;
@@ -128,3 +128,5 @@ button { font-family: inherit; cursor: pointer; }
   background: rgba(0,0,0,.22); text-shadow: 0 2px 3px rgba(0,0,0,.4); }
 .lvl.boss:not(.locked) { background: radial-gradient(circle at 35% 30%, #bfe6ff, #3a8be0 60%, #1b3f8f); box-shadow: 0 5px 0 #0f2a66, 0 8px 14px rgba(0,0,0,.3), inset 0 2px 0 rgba(255,255,255,.5); color: #fff; }
 .lvl.boss.done { background: radial-gradient(circle at 35% 30%, #ffe98a, #ffb81a 60%, #d27a00); }
+.title span:first-child { font-size: min(9vw, 5.5vh, 46px); letter-spacing: 6px;
+  background: linear-gradient(#e6fbff, #5fd0ff 55%, #1a8fd6); -webkit-background-clip: text; background-clip: text; -webkit-text-stroke: 2px #0d4f7a; }

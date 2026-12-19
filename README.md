@@ -1,6 +1,6 @@
-# Granca Maniac 🍭
+# Summer Candy Maniac 🍭
 
-Et fargerikt match-3-spill i nettleseren. Hjelp Granca å redde godterifabrikken fra den gretne Isbaronen!
+Et fargerikt sommer-match-3-spill i nettleseren. Hjelp Granca å redde godterifabrikken fra den gretne Isbaronen!
 
 **Spill her:** https://oscarjacobsen.no/granca-maniac/
 
