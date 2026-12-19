@@ -10,6 +10,8 @@ Et fargerikt sommer-match-3-spill i nettleseren. Hjelp Granca å redde godterifa
 - Fungerer på mobil og PC, kan installeres som app (PWA) og spilles uten nett
 - Fremgang og stjerner lagres i nettleseren
 
+Eget app-ikon: legg en bildefil i mappa `ikon/` (se ikon/LES-MEG.md).
+
 Ren HTML/CSS/JavaScript uten avhengigheter. Publiseres automatisk til GitHub Pages ved push til `main`
 (`.github/workflows/pages.yml`).
 

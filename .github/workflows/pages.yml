@@ -22,6 +22,15 @@ jobs:
         run: |
           mkdir _site
           cp -r index.html style.css game.js sw.js logo.svg baron.svg manifest.webmanifest icons _site/
+      - name: Bruk eget ikon hvis det er lastet opp i ikon/
+        run: |
+          bilde=$(find ikon -maxdepth 1 -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.webp' \) | sort | head -n 1)
+          if [ -n "$bilde" ]; then
+            pip install --quiet pillow
+            python3 tools/make_icons.py "$bilde" _site/icons
+          else
+            echo "Ingen bilde i ikon/, bruker standardikonet."
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
