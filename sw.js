@@ -1,5 +1,5 @@
 // Summer Candy Maniac service worker: gjør spillet spillbart uten nett.
-const CACHE = 'granca-maniac-v3';
+const CACHE = 'granca-maniac-v4';
 const FILES = ['./', 'index.html', 'style.css', 'game.js', 'logo.svg', 'baron.svg', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
