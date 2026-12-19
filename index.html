@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Granca Maniac</title>
+<meta name="description" content="Granca Maniac – bytt, match og knus søtsakene i et fargerikt match-3-spill.">
+<meta name="theme-color" content="#7a1fa2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Granca">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="home" class="screen active">
+  <img class="logo" src="logo.svg" alt="Granca Maniac logo">
+  <h1 class="title"><span>GRANCA</span><span>MANIAC</span></h1>
+  <p class="tagline">Bytt, match og knus søtsakene!</p>
+  <div class="menu">
+    <button class="btn big" id="btnPlay">Spill</button>
+    <button class="btn" id="btnLevels">Velg nivå</button>
+    <button class="btn" id="btnStory">Historien</button>
+    <button class="btn" id="btnHelp">Slik spiller du</button>
+  </div>
+  <button class="icon-btn sound" id="btnSoundHome" aria-label="Lyd av/på">🔊</button>
+</div>
+
+<div id="map" class="screen">
+  <header class="bar">
+    <button class="icon-btn" id="btnMapBack" aria-label="Tilbake">←</button>
+    <h2>Velg nivå</h2>
+    <span class="total-stars" id="totalStars">★ 0</span>
+  </header>
+  <div class="levels" id="levelGrid"></div>
+</div>
+
+<div id="game" class="screen">
+  <header class="hud">
+    <button class="icon-btn" id="btnGameBack" aria-label="Meny">☰</button>
+    <div class="hud-box moves"><small>Trekk</small><b id="hudMoves">0</b></div>
+    <div class="hud-box goals"><small id="hudLevel">Nivå 1</small><div id="hudGoals"></div></div>
+    <div class="hud-box score"><small>Poeng</small><b id="hudScore">0</b>
+      <div class="progress"><div id="hudBar"></div><i class="mark" id="mark1"></i><i class="mark" id="mark2"></i><i class="mark" id="mark3"></i></div>
+    </div>
+  </header>
+  <div class="board-wrap" id="boardWrap"><canvas id="board"></canvas></div>
+  <div class="footer-row">
+    <img class="mini-logo" src="logo.svg" alt="">
+    <div class="speech" id="speech">Lykke til!</div>
+    <button class="icon-btn sound" id="btnSoundGame" aria-label="Lyd av/på">🔊</button>
+  </div>
+</div>
+
+<div id="overlay" class="overlay hidden"><div class="modal" id="modal"></div></div>
+
+<script src="game.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
+</script>
+</body>
+</html>
